@@ -19,7 +19,7 @@ spec:
         envFrom:
         - secretRef:
             name: keycloak-env
-        image: ghcr.io/ocf/rt:be63c63926b6b0455542074681e6a798173ec86d
+        image: ghcr.io/ocf/rt:e1819d0a266fb88ded88fb4f577cad8f3fa5950a
         imagePullPolicy: IfNotPresent
         name: rt-nginx
         ports:
