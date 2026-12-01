@@ -19,8 +19,8 @@ spec:
         - name: OCFWEB_TESTING
           value: '0'
         - name: OCFWEB_PROD_VERSION
-          value: 5181f0162a2817d7585ac9c90b8fc34f2d0032d7
-        image: ghcr.io/ocf/ocfweb-worker:5181f0162a2817d7585ac9c90b8fc34f2d0032d7
+          value: b66a8f8dd0ac2417addff0b0ac4fb22190d2e35d
+        image: ghcr.io/ocf/ocfweb-worker:b66a8f8dd0ac2417addff0b0ac4fb22190d2e35d
         imagePullPolicy: IfNotPresent
         name: main
         ports:
