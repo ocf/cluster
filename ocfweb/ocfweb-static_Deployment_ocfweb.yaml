@@ -19,8 +19,8 @@ spec:
         - name: OCFWEB_TESTING
           value: '0'
         - name: OCFWEB_PROD_VERSION
-          value: e5e9cbbb66dc4583c00157fd3344f56ef59bfc72
-        image: ghcr.io/ocf/ocfweb-static:e5e9cbbb66dc4583c00157fd3344f56ef59bfc72
+          value: 12cb321053b816f0aed193869f4051f863ae6534
+        image: ghcr.io/ocf/ocfweb-static:12cb321053b816f0aed193869f4051f863ae6534
         imagePullPolicy: IfNotPresent
         livenessProbe:
           failureThreshold: 6
